@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #050505;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Neon glow text */
+.logo {
+  color: #0ff;
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #f0f;
+  text-decoration: none;
+  text-shadow: 0 0 5px #f0f;
+}
+
+/* Cards */
+main {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.card {
+  padding: 20px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid #0ff;
+  box-shadow: 0 0 10px #0ff;
+  animation: float 3s ease-in-out infinite alternate;
+}
+
+/* Floating chaos effect */
+@keyframes float {
+  from { transform: translateY(0px); }
+  to { transform: translateY(20px); }
+}
+
+/* Background glow */
+.background {
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, #0ff, transparent, #f0f);
+  opacity: 0.1;
+  animation: moveBg 10s linear infinite;
+}
+
+@keyframes moveBg {
+  from { transform: translate(-25%, -25%); }
+  to { transform: translate(25%, 25%); }
+}
